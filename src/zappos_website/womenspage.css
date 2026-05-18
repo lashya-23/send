@@ -1,0 +1,114 @@
+*{
+    margin: 0;
+    padding: 0; 
+    scroll-behavior: smooth;
+    box-sizing: border-box;
+}
+#salesimg{
+    /* width: 100%; */
+    height: 140px;
+    /* border: 1px solid black; */
+     margin: auto; 
+    object-fit: contain;
+   }
+#salesimg img{
+    height: 100%;
+    width: 100%; 
+   
+}
+#part{
+    display: grid;
+    margin: 20px;
+    grid-template-columns:1fr 4fr;
+    gap: 10px;
+    justify-content: start;
+    align-items: start;
+}
+#part div{
+    /* border: 1px solid black; */
+
+}
+#container{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(100px,250px));
+     gap: 10px; 
+    /* padding: 10px; */
+    justify-content: space-evenly;
+    align-items: start;
+
+}
+#product{
+    width: 250px;
+    height: 600px;
+    /* border: 1px solid black; */
+    display: flex;
+    align-items: start;
+    justify-content: start;
+    flex-direction: column;
+    flex-wrap: wrap;
+    overflow: hidden;
+    /* background-color: rgb(203, 229, 239); */
+    gap: 5px;
+
+}
+#product img{
+    width: 230px;
+    height: 350px;
+    object-fit: contain;
+     border: 1px solid black;  
+    margin-top: 5px;
+    border-radius: 10%;
+   
+
+}
+#color{
+    display: flex;
+    gap: 5px;
+    /* margin-top: 5px; */
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    text-align: center;
+
+}
+#color div{
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    border: 1px solid black;
+}
+#rating{
+    display: flex;
+    gap: 5px;
+    justify-content: start;
+    align-items: start;
+}
+#cartbtn{
+    width: 150px;
+    height: 40px;
+    border-radius: 10px;
+    background-color: rgb(48, 146, 48);
+    color: white;
+}
+@media only screen and (max-width: 600px) {
+    #part{
+        display: flex;
+         flex-direction: row; 
+        /* gap: 20px; */
+        width: 100%;
+    }
+    #container{
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+    #product{
+        width: 100%;
+        height: auto;
+    }
+    #product img{
+        width: 100%;
+        height: auto;
+    }
+}

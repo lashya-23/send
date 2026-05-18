@@ -1,0 +1,82 @@
+#parentcomponent{
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+#logo{
+    width: 100px;
+    height: 60px;
+    background-color: black;
+    color: white;
+     font-size: 30px; 
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+}
+#content{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 400px;
+    height: 50px;
+    background-color: white;
+    border-radius: 10px;
+    border: 1px solid black;
+}
+#input{
+    width: 300px;
+    height: 50px;
+    
+    border-radius: 10px;
+    padding: 5px;
+    &:focus{
+        outline-color: aqua;
+        background-color: yellowgreen;
+    }
+}
+#inputbar{
+    display: flex;
+    justify-content: center;
+    align-items: start;
+}
+#barpare{
+    width: 50px;
+    height: 60px;
+    display: none;
+}
+#bar{
+    width: 50px;
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;    
+}
+#show{
+    display: none;
+    width: 150px;
+    border: 2px solid rgb(198, 81, 81);
+    border-radius: 10px;
+    box-shadow: 3px 3px 5px 2px rgb(114, 21, 21)    ;
+    line-height: 40px;
+    text-align: center;
+    /* position: absolute; */
+    margin-top: -20px;
+    margin-left: 20px;
+    
+}
+#show div{
+    &:hover{
+        background-color: black;
+        color: white;
+    }
+}
+@media (max-width:750px){
+    #content{
+        display: none;
+    }
+    #barpare{
+        display: block;
+    }
+}
